@@ -1,0 +1,32 @@
+# Reddit sources, read through the official API (PRAW, read-only app credentials).
+# A missing/private subreddit is logged and skipped, never fatal.
+subreddits:
+  - IndianSkincareAddicts
+  - HaircareScience
+  - IndianBeautyDeals
+  - IndianHaircare
+  - tressless
+
+# Posts must mention one of these (regex) to be kept; they are also the search queries.
+search_queries:
+  - hair fall
+  - hairfall
+  - hair loss
+  - hair growth
+  - hair thinning
+  - hair shedding
+  - rosemary oil
+  - minoxidil
+  - onion oil
+  - redensyl
+  - biotin hair
+  - anti hairfall shampoo
+  - hair serum
+  - Minimalist hair
+  - Mamaearth hair
+  - Derma Co hair
+  - Plum hair
+  - WOW hair
+  - Pilgrim hair
+
+relevance_regex: 'hair|scalp|shedding|minoxidil|rosemary|redensyl|biotin|dandruff|bald|thinning|receding'

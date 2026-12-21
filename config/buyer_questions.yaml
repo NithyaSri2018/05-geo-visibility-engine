@@ -1,0 +1,45 @@
+# FIXED buyer-question set for share of voice. Wording is part of the method: changing a
+# question breaks the time series, so add new ids instead of editing. Bump `version` if you do.
+# All questions are deliberately unbranded so we measure organic recommendation.
+version: 1
+questions:
+  - {id: q01, category: product-rec, text: "What is the best shampoo for hair fall in India?"}
+  - {id: q02, category: product-rec, text: "Which hair serum is best for hair growth in India?"}
+  - {id: q03, category: product-rec, text: "Best anti hair fall oil in India?"}
+  - {id: q04, category: product-rec, text: "Which hair growth serum works for women with thinning hair in India?"}
+  - {id: q05, category: product-rec, text: "What is the best hair mask for hair fall and breakage in India?"}
+  - {id: q06, category: product-rec, text: "Which Indian brand has the best hair fall control range?"}
+  - {id: q07, category: budget, text: "Best hair fall shampoo under 500 rupees in India?"}
+  - {id: q08, category: budget, text: "Best affordable hair growth serum under 800 rupees in India?"}
+  - {id: q09, category: budget, text: "Best budget hair oil for hair fall in India?"}
+  - {id: q10, category: ingredient, text: "Is rosemary oil actually good for hair growth?"}
+  - {id: q11, category: ingredient, text: "Does Redensyl work for hair growth?"}
+  - {id: q12, category: ingredient, text: "Does biotin help with hair fall?"}
+  - {id: q13, category: ingredient, text: "Is minoxidil safe to use, and what are good alternatives?"}
+  - {id: q14, category: ingredient, text: "Does onion oil really reduce hair fall?"}
+  - {id: q15, category: ingredient, text: "Does caffeine in hair serums help with hair thinning?"}
+  - {id: q16, category: ingredient, text: "What does rice water do for hair?"}
+  - {id: q17, category: ingredient, text: "Are hair serums with peptides worth buying?"}
+  - {id: q18, category: problem, text: "Why am I losing so much hair and what can I do about it in India?"}
+  - {id: q19, category: problem, text: "How can I reduce hair fall during monsoon in India?"}
+  - {id: q20, category: problem, text: "How to reduce hair fall after pregnancy?"}
+  - {id: q21, category: problem, text: "What is the best way to deal with hair fall caused by hard water?"}
+  - {id: q22, category: problem, text: "How to stop hair fall due to stress?"}
+  - {id: q23, category: problem, text: "How to control dandruff and hair fall together?"}
+  - {id: q24, category: problem, text: "What helps with receding hairline in men?"}
+  - {id: q25, category: problem, text: "How to improve hair density naturally?"}
+  - {id: q26, category: routine, text: "What is a good hair care routine for hair fall?"}
+  - {id: q27, category: routine, text: "How often should I oil my hair to reduce hair fall?"}
+  - {id: q28, category: routine, text: "How long does it take to see results from a hair growth serum?"}
+  - {id: q29, category: routine, text: "Can I use a hair growth serum and minoxidil together?"}
+  - {id: q30, category: routine, text: "Should I use a conditioner if I have hair fall?"}
+  - {id: q31, category: safety, text: "Are sulphate free shampoos better for hair fall?"}
+  - {id: q32, category: safety, text: "Do hair growth serums have side effects?"}
+  - {id: q33, category: safety, text: "Are hair fall products from D2C brands in India effective or just marketing?"}
+  - {id: q34, category: comparison, text: "Which is better for hair fall: oil, serum or shampoo?"}
+  - {id: q35, category: comparison, text: "Rosemary oil vs onion oil for hair growth: which is better?"}
+  - {id: q36, category: comparison, text: "Which are the best Indian D2C brands for hair care?"}
+  - {id: q37, category: product-rec, text: "Best scalp serum for hair fall in India?"}
+  - {id: q38, category: product-rec, text: "Best hair growth products on Nykaa or Amazon India?"}
+  - {id: q39, category: product-rec, text: "Which shampoo is good for oily scalp with hair fall in India?"}
+  - {id: q40, category: product-rec, text: "What are the best hair care products with rosemary in India?"}

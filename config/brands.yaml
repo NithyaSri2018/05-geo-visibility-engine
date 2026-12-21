@@ -1,0 +1,47 @@
+# Brands tracked in share-of-voice. `aliases` are regexes (case-insensitive, matched against answer text).
+brand: Pilgrim
+brands:
+  - name: Pilgrim
+    is_own: true
+    aliases: ['pilgrim', 'discoverpilgrim']
+  - name: Minimalist
+    aliases: ['\b(be\s*)?minimalist\b(?!\s+(routine|approach|lifestyle|regimen|skincare routine|skincare|diet))', 'beminimalist']
+  - name: Mamaearth
+    aliases: ['mama\s*earth']
+  - name: The Derma Co
+    aliases: ['the\s+derma\s+co', 'derma\s+co\b', 'thedermaco']
+  - name: Plum
+    aliases: ['plum\s*goodness', 'plumgoodness', '\bplum\b']
+  - name: WOW Skin Science
+    aliases: ['wow\s+skin\s+science', 'wow\s+skin', 'wowskin']
+
+# Pilgrim hair pages used as link targets in content drafts (verified on discoverpilgrim.com).
+pilgrim_site: https://discoverpilgrim.com
+pilgrim_collections:
+  - {name: "Hair Fall & Hair Growth", url: "https://discoverpilgrim.com/collections/hair-fall-hair-growth"}
+  - {name: "Hair Care", url: "https://discoverpilgrim.com/collections/hair-care"}
+pilgrim_products:
+  - name: "3% Redensyl, 4% Anagain & 5% Capilia Stem Cell Complex Hair Growth Serum"
+    url: "https://discoverpilgrim.com/products/3-redensyl-4-anagain-hair-growth-serum"
+    key_ingredients: ["Redensyl", "Anagain", "Capilia Stem Cell Complex", "Rosemary"]
+    type: serum
+  - name: "RootActive Anti-Hairfall Serum with Spanish Rosemary"
+    url: "https://discoverpilgrim.com/products/rootactive-anti-hairfall-serum-with-spanish-rosemary"
+    key_ingredients: ["Spanish Rosemary", "Biotin", "Caffeine", "Saw palmetto"]
+    type: serum
+  - name: "Spanish Rosemary Anti-Hairfall Oil with Biotin"
+    url: "https://discoverpilgrim.com/products/spanish-rosemary-biotin-hair-growth-oil"
+    key_ingredients: ["Rosemary leaf oil", "Biotin", "Argan oil", "Almond oil", "Coconut oil"]
+    type: oil
+  - name: "Spanish Rosemary & Multi-Protein Serum Anti-Hairfall Shampoo"
+    url: "https://discoverpilgrim.com/products/spanish-rosemary-biotin-anti-hairfall-shampoo"
+    key_ingredients: ["Multi-protein serum", "Biotin", "Niacinamide", "Hyaluronic acid"]
+    type: shampoo
+  - name: "Spanish Rosemary & Biotin Anti-Hairfall Hair Mask"
+    url: "https://discoverpilgrim.com/products/spanish-rosemary-biotin-anti-hairfall-hair-mask"
+    key_ingredients: ["Spanish Rosemary", "Biotin"]
+    type: mask
+  - name: "Hairfall Control Shampoo (Redensyl & Anagain)"
+    url: "https://discoverpilgrim.com/products/redensyl-anagain-hairfall-control-shampoo"
+    key_ingredients: ["Redensyl", "Anagain"]
+    type: shampoo

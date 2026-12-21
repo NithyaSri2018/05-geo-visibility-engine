@@ -1,0 +1,53 @@
+gemini_model: gemini-3.5-flash-lite   # 2.5-flash is closed to new users; override with env GEMINI_MODEL
+embedding_model: gemini-embedding-001
+gemini_min_interval_s: 4.5        # free tier is roughly 15 requests/min
+gemini_max_retries: 6
+# Tried in order when the primary is overloaded/quota-limited. Used for rewriting and drafting only,
+# never for share-of-voice measurement or embeddings (those must stay on one fixed model).
+gemini_fallback_models: [gemini-3.1-flash-lite, gemini-3.5-flash]
+
+# Reddit ingestion
+reddit_search_limit: 100          # per (subreddit, query)
+reddit_time_filter: year          # first run looks back a year; later runs are deduped by id
+reddit_comment_posts: 15          # posts per run whose top-level comments are mined for questions
+reddit_min_chars: 15
+reddit_max_chars: 1500
+
+# YouTube comments via the official YouTube Data API v3 (free key; ~10,000 quota units/day,
+# a search costs 100 units, a comment page 1 unit). Active only when YOUTUBE_API_KEY is set.
+youtube_lookback_days: 365
+youtube_videos_per_query: 10
+youtube_comment_pages: 2          # x100 newest comments per video
+youtube_queries:
+  - hair fall solution india
+  - hair growth serum review india
+  - rosemary oil for hair growth
+  - minoxidil results india
+  - onion oil hair fall
+  - anti hair fall shampoo india
+  - best hair serum for hair fall
+  - redensyl hair serum review
+  - hair fall dermatologist advice india
+  - Minimalist hair serum review
+  - Mamaearth onion oil review
+  - Pilgrim hair serum review
+
+# Question grouping
+normalize_batch: 25
+# Similarities below are measured on MEAN-CENTRED embeddings (see cluster._mu). Measured on real data:
+# members sit >=0.64 from their group centre, a stray question's best match is ~0.44, centres are <=0.66 apart.
+cluster_center_embeddings: true
+cluster_assign_threshold: 0.50    # cosine to a group centre needed to join an existing group
+cluster_new_distance: 0.65        # average-linkage cosine distance cutoff when forming brand-new groups
+cluster_merge_threshold: 0.75     # near-duplicate group centres above this get merged
+half_life_days: 45                # recency weighting for ranking
+top_n: 30
+
+# Share of voice
+sov_grounding: true              # Google Search grounding on. false = no live search, no citations (labelled in the model column)
+sov_repeats: 3                    # repeats per question; a brand counts if in a majority
+sov_max_failed_question_share: 0.2
+
+# Content
+content_candidates: 10            # top groups that get the Pilgrim gap check
+content_picks: 3
